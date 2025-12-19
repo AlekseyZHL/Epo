@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Базовый градиент -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#0D47A1"
+                android:centerColor="#1976D2"
+                android:endColor="#42A5F5" />
+        </shape>
+    </item>
+    
+    <!-- Добавляем паттерн для текстуры -->
+    <item android:drawable="@drawable/pattern_background" android:alpha="0.1"/>
+    
+    <!-- Световые блики -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="45"
+                android:type="radial"
+                android:gradientRadius="400dp"
+                android:startColor="#40FFFFFF"
+                android:centerColor="#20FFFFFF"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+    
+</layer-list>

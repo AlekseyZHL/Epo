@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Фон круга - голубой для Зики -->
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="M24,4 C35.046,4 44,12.954 44,24 C44,35.046 35.046,44 24,44 C12.954,44 4,35.046 4,24 C4,12.954 12.954,4 24,4 Z"/>
+    
+    <!-- Внутренний круг -->
+    <path
+        android:fillColor="#0097A7"
+        android:pathData="M24,8 C32.837,8 40,15.163 40,24 C40,32.837 32.837,40 24,40 C15.163,40 8,32.837 8,24 C8,15.163 15.163,8 24,8 Z"/>
+    
+    <!-- Комар слева -->
+    <path
+        android:fillColor="#B2EBF2"
+        android:pathData="M12,20 C10,20 8,22 8,24 C8,26 10,28 12,28 C14,28 16,26 16,24 C16,22 14,20 12,20 Z"/>
+    
+    <!-- Крылья комара -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M10,18 C8,16 6,18 6,20 C6,22 8,24 10,22 Z"/>
+    
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M14,18 C16,16 18,18 18,20 C18,22 16,24 14,22 Z"/>
+    
+    <!-- Человек справа -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M32,20 C34,20 36,22 36,24 C36,26 34,28 32,28 C30,28 28,26 28,24 C28,22 30,20 32,20 Z"/>
+    
+    <!-- Голова человека -->
+    <path
+        android:fillColor="#B2EBF2"
+        android:pathData="M30,16 C32,16 34,18 34,20 C34,22 32,24 30,24 C28,24 26,22 26,20 C26,18 28,16 30,16 Z"/>
+    
+    <!-- Символы передачи между популяциями -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M18,24 C20,22 22,22 24,24 C26,26 28,26 30,24"/>
+    
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M18,24 C20,26 22,26 24,24 C26,22 28,22 30,24"/>
+    
+    <!-- Буква Z -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,30 L28,30 L20,38 L28,38 L20,38 L20,30 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,32 L26,32 L22,36 L26,36 L22,36 L22,32 Z"/>
+    
+    <!-- Стрелки передачи -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M16,22 L20,24 L16,26 L16,22 Z"/>
+    
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M32,22 L28,24 L32,26 L32,22 Z"/>
+    
+    <!-- Дополнительные детали - половой путь передачи -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M30,26 C31,27 32,27 33,26 C32,25 31,25 30,26 Z"/>
+    
+</vector>

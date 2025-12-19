@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Ошибка/Неактивен -->
+    <item android:state_enabled="false">
+        <layer-list>
+            <!-- Внешнее красное свечение -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:type="radial"
+                        android:gradientRadius="16dp"
+                        android:startColor="#40F44336"
+                        android:centerColor="#20F44336"
+                        android:endColor="#00000000" />
+                    <size android:width="16dp" android:height="16dp" />
+                </shape>
+            </item>
+            
+            <!-- Основной красный индикатор -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:angle="135"
+                        android:startColor="#F44336"
+                        android:centerColor="#EF5350"
+                        android:endColor="#E57373" />
+                    <stroke
+                        android:width="2dp"
+                        android:color="#FFFFFF" />
+                    <size android:width="12dp" android:height="12dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    
+    <!-- Предупреждение -->
+    <item android:state_checked="true">
+        <layer-list>
+            <!-- Внешнее желтое свечение -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:type="radial"
+                        android:gradientRadius="16dp"
+                        android:startColor="#40FFC107"
+                        android:centerColor="#20FFC107"
+                        android:endColor="#00000000" />
+                    <size android:width="16dp" android:height="16dp" />
+                </shape>
+            </item>
+            
+            <!-- Основной желтый индикатор -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:angle="135"
+                        android:startColor="#FFC107"
+                        android:centerColor="#FFCA28"
+                        android:endColor="#FFD54F" />
+                    <stroke
+                        android:width="2dp"
+                        android:color="#FFFFFF" />
+                    <size android:width="12dp" android:height="12dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    
+    <!-- Активен/Успех -->
+    <item android:state_enabled="true">
+        <layer-list>
+            <!-- Внешнее зеленое свечение -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:type="radial"
+                        android:gradientRadius="16dp"
+                        android:startColor="#404CAF50"
+                        android:centerColor="#204CAF50"
+                        android:endColor="#00000000" />
+                    <size android:width="16dp" android:height="16dp" />
+                </shape>
+            </item>
+            
+            <!-- Среднее свечение -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:type="radial"
+                        android:gradientRadius="12dp"
+                        android:startColor="#664CAF50"
+                        android:centerColor="#334CAF50"
+                        android:endColor="#00000000" />
+                    <size android:width="16dp" android:height="16dp" />
+                </shape>
+            </item>
+            
+            <!-- Основной зеленый индикатор -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:angle="135"
+                        android:startColor="#4CAF50"
+                        android:centerColor="#66BB6A"
+                        android:endColor="#81C784" />
+                    <stroke
+                        android:width="2dp"
+                        android:color="#FFFFFF" />
+                    <size android:width="12dp" android:height="12dp" />
+                </shape>
+            </item>
+            
+            <!-- Внутренний блик -->
+            <item>
+                <shape android:shape="oval">
+                    <gradient
+                        android:type="radial"
+                        android:gradientRadius="4dp"
+                        android:startColor="#80FFFFFF"
+                        android:centerColor="#40FFFFFF"
+                        android:endColor="#00000000" />
+                    <size android:width="8dp" android:height="8dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    
+</selector>

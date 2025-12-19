@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item android:duration="600">
+        <set>
+            <shape android:shape="rectangle">
+                <gradient
+                    android:angle="0"
+                    android:startColor="@color/primary"
+                    android:centerColor="#42A5F5"
+                    android:endColor="#64B5F6" />
+                <corners android:radius="4dp" />
+                <size android:width="10dp" android:height="20dp" />
+            </shape>
+            <alpha android:fromAlpha="0.6" android:toAlpha="1.0" android:duration="600"/>
+        </set>
+    </item>
+    
+    <item android:duration="600">
+        <set>
+            <shape android:shape="rectangle">
+                <gradient
+                    android:angle="0"
+                    android:startColor="#42A5F5"
+                    android:centerColor="#64B5F6"
+                    android:endColor="#90CAF9" />
+                <corners android:radius="4dp" />
+                <size android:width="15dp" android:height="20dp" />
+            </shape>
+            <alpha android:fromAlpha="0.8" android:toAlpha="1.0" android:duration="600"/>
+        </set>
+    </item>
+    
+    <item android:duration="600">
+        <set>
+            <shape android:shape="rectangle">
+                <gradient
+                    android:angle="0"
+                    android:startColor="#64B5F6"
+                    android:centerColor="#90CAF9"
+                    android:endColor="#BBDEFB" />
+                <corners android:radius="4dp" />
+                <size android:width="20dp" android:height="20dp" />
+            </shape>
+            <alpha android:fromAlpha="1.0" android:toAlpha="0.9" android:duration="600"/>
+        </set>
+    </item>
+    
+    <item android:duration="600">
+        <set>
+            <shape android:shape="rectangle">
+                <gradient
+                    android:angle="0"
+                    android:startColor="#90CAF9"
+                    android:centerColor="#BBDEFB"
+                    android:endColor="#E3F2FD" />
+                <corners android:radius="4dp" />
+                <size android:width="25dp" android:height="20dp" />
+            </shape>
+            <alpha android:fromAlpha="0.9" android:toAlpha="0.7" android:duration="600"/>
+        </set>
+    </item>
+    
+    <item android:duration="600">
+        <set>
+            <shape android:shape="rectangle">
+                <gradient
+                    android:angle="0"
+                    android:startColor="#BBDEFB"
+                    android:centerColor="#E3F2FD"
+                    android:endColor="#FFFFFF" />
+                <corners android:radius="4dp" />
+                <size android:width="30dp" android:height="20dp" />
+            </shape>
+            <alpha android:fromAlpha="0.7" android:toAlpha="0.5" android:duration="600"/>
+        </set>
+    </item>
+    
+</animation-list>

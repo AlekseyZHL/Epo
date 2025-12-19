@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Фон круга - фиолетовый для Эболы -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M24,4 C35.046,4 44,12.954 44,24 C44,35.046 35.046,44 24,44 C12.954,44 4,35.046 4,24 C4,12.954 12.954,4 24,4 Z"/>
+    
+    <!-- Внутренний круг -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M24,8 C32.837,8 40,15.163 40,24 C40,32.837 32.837,40 24,40 C15.163,40 8,32.837 8,24 C8,15.163 15.163,8 24,8 Z"/>
+    
+    <!-- Основной вирус Эболы - удлиненная форма -->
+    <path
+        android:fillColor="#E1BEE7"
+        android:pathData="M20,12 C18,12 16,14 16,16 L16,32 C16,34 18,36 20,36 C22,36 24,34 24,32 L24,16 C24,14 22,12 20,12 Z"/>
+    
+    <path
+        android:fillColor="#E1BEE7"
+        android:pathData="M28,12 C30,12 32,14 32,16 L32,32 C32,34 30,36 28,36 C26,36 24,34 24,32 L24,16 C24,14 26,12 28,12 Z"/>
+    
+    <!-- Центральная часть -->
+    <path
+        android:fillColor="#BA68C8"
+        android:pathData="M18,16 C17,16 16,17 16,18 L16,30 C16,31 17,32 18,32 C19,32 20,31 20,30 L20,18 C20,17 19,16 18,16 Z"/>
+    
+    <path
+        android:fillColor="#BA68C8"
+        android:pathData="M30,16 C31,16 32,17 32,18 L32,30 C32,31 31,32 30,32 C29,32 28,31 28,30 L28,18 C28,17 29,16 30,16 Z"/>
+    
+    <!-- Буква E -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,18 L18,18 L18,24 L14,24 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,21 L17,21 L14,21 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,24 L18,24 L18,24 L14,24 Z"/>
+    
+    <!-- Буква B -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,18 C32.343,18 31,19.343 31,21 C31,22.657 32.343,24 34,24 C35.657,24 37,22.657 37,21 C37,19.343 35.657,18 34,18 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24 C35.657,24 37,25.343 37,27 C37,28.657 35.657,30 34,30 C32.343,30 31,28.657 31,27 C31,25.343 32.343,24 34,24 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,18 L37,18 L37,30 L34,30 Z"/>
+    
+    <!-- Больничный крест -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M22,26 L26,26 L26,22 L30,22 L30,26 L34,26 L34,30 L30,30 L30,34 L26,34 L26,30 L22,30 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,28 L28,28 L28,24 L32,24 L32,28 L36,28 L36,32 L32,32 L32,36 L28,36 L28,32 L24,32 Z"/>
+    
+</vector>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item android:duration="500">
+        <set>
+            <shape android:shape="oval">
+                <gradient
+                    android:type="radial"
+                    android:gradientRadius="20dp"
+                    android:startColor="@color/primary"
+                    android:centerColor="#66FFFFFF"
+                    android:endColor="#00000000" />
+                <size android:width="20dp" android:height="20dp" />
+            </shape>
+            <alpha android:fromAlpha="0.3" android:toAlpha="1.0" android:duration="500"/>
+        </set>
+    </item>
+    
+    <item android:duration="500">
+        <set>
+            <shape android:shape="oval">
+                <gradient
+                    android:type="radial"
+                    android:gradientRadius="25dp"
+                    android:startColor="@color/accent"
+                    android:centerColor="#66FFFFFF"
+                    android:endColor="#00000000" />
+                <size android:width="25dp" android:height="25dp" />
+            </shape>
+            <alpha android:fromAlpha="0.5" android:toAlpha="1.0" android:duration="500"/>
+        </set>
+    </item>
+    
+    <item android:duration="500">
+        <set>
+            <shape android:shape="oval">
+                <gradient
+                    android:type="radial"
+                    android:gradientRadius="30dp"
+                    android:startColor="@color/success"
+                    android:centerColor="#66FFFFFF"
+                    android:endColor="#00000000" />
+                <size android:width="30dp" android:height="30dp" />
+            </shape>
+            <alpha android:fromAlpha="0.7" android:toAlpha="1.0" android:duration="500"/>
+        </set>
+    </item>
+    
+    <item android:duration="500">
+        <set>
+            <shape android:shape="oval">
+                <gradient
+                    android:type="radial"
+                    android:gradientRadius="35dp"
+                    android:startColor="@color/warning"
+                    android:centerColor="#66FFFFFF"
+                    android:endColor="#00000000" />
+                <size android:width="35dp" android:height="35dp" />
+            </shape>
+            <alpha android:fromAlpha="0.8" android:toAlpha="1.0" android:duration="500"/>
+        </set>
+    </item>
+    
+    <item android:duration="500">
+        <set>
+            <shape android:shape="oval">
+                <gradient
+                    android:type="radial"
+                    android:gradientRadius="40dp"
+                    android:startColor="@color/secondary"
+                    android:centerColor="#66FFFFFF"
+                    android:endColor="#00000000" />
+                <size android:width="40dp" android:height="40dp" />
+            </shape>
+            <alpha android:fromAlpha="1.0" android:toAlpha="0.3" android:duration="500"/>
+        </set>
+    </item>
+    
+</animation-list>

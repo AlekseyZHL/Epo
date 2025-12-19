@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Фон круга -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M24,4 C35.046,4 44,12.954 44,24 C44,35.046 35.046,44 24,44 C12.954,44 4,35.046 4,24 C4,12.954 12.954,4 24,4 Z"/>
+    
+    <!-- Внутренний круг -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M24,8 C32.837,8 40,15.163 40,24 C40,32.837 32.837,40 24,40 C15.163,40 8,32.837 8,24 C8,15.163 15.163,8 24,8 Z"/>
+    
+    <!-- Буква S -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,16 C19.657,16 21,14.657 21,13 C21,11.343 19.657,10 18,10 C16.343,10 15,11.343 15,13 C15,14.657 16.343,16 18,16 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,22 C19.657,22 21,20.657 21,19 C21,17.343 19.657,16 18,16 C16.343,16 15,17.343 15,19 C15,20.657 16.343,22 18,22 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,22 C28.343,22 27,20.657 27,19 C27,17.343 28.343,16 30,16 C31.657,16 33,17.343 33,19 C33,20.657 31.657,22 30,22 Z"/>
+    
+    <!-- Буква I -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,16 L26,16 L26,22 L22,22 Z"/>
+    
+    <!-- Буква R -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,16 C34.343,16 33,17.343 33,19 C33,20.657 34.343,22 36,22 C37.657,22 39,20.657 39,19 C39,17.343 37.657,16 36,16 Z"/>
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,22 L39,22 L36,28 L36,22 Z"/>
+    
+    <!-- Стрелка выздоровления -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M32,30 L36,34 L32,38 L34,38 L38,34 L34,30 L34,30 Z"/>
+    
+</vector>

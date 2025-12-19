@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Основные цвета приложения -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent">#FF5722</color>
+    <color name="secondary">#9E9E9E</color>
+    <color name="warning">#FFC107</color>
+    
+    <!-- Цвета для моделей эпидемий -->
+    <color name="sir_color">#4CAF50</color>
+    <color name="seir_color">#FF9800</color>
+    <color name="seird_color">#F44336</color>
+    <color name="ebola_color">#9C27B0</color>
+    <color name="zika_color">#00BCD4</color>
+    
+    <!-- Текст -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_primary_light">#FFFFFF</color>
+    <color name="text_secondary_light">#CCFFFFFF</color>
+    
+    <!-- Фон -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="white_alpha">#CCFFFFFF</color>
+    
+    <!-- Информационный раздел -->
+    <color name="info_title">#1976D2</color>
+    <color name="info_text">#424242</color>
+    <color name="info_background">#E3F2FD</color>
+    
+    <!-- Дополнительные цвета для UI -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="background_overlay">#80000000</color>
+    <color name="chart_grid">#FFCCCCCC</color>
+    <color name="chart_grid_light">#33CCCCCC</color>
+    
+    <!-- Цвета для темной темы -->
+    <color name="primary_dark_theme">#1565C0</color>
+    <color name="primary_darker">#0D47A1</color>
+    <color name="accent_dark">#E64A19</color>
+    <color name="accent_darker">#BF360C</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="text_primary_light_dark">#FFFFFF</color>
+    <color name="text_secondary_light_dark">#B3FFFFFF</color>
+    <color name="card_background_dark">#2D2D2D</color>
+    <color name="info_background_dark">#263238</color>
+    <color name="white_alpha_dark">#1AFFFFFF</color>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Внешнее свечение -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="12dp"
+                android:startColor="#80FFFFFF"
+                android:centerColor="#40FFFFFF"
+                android:endColor="#00000000" />
+            <size android:width="16dp" android:height="16dp" />
+        </shape>
+    </item>
+    
+    <!-- Основная точка -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="6dp"
+                android:startColor="#FFFFFF"
+                android:centerColor="#F0FFFFFF"
+                android:endColor="#E0FFFFFF" />
+            <size android:width="8dp" android:height="8dp" />
+        </shape>
+    </item>
+    
+</layer-list>
